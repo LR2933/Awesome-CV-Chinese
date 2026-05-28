@@ -1,64 +1,64 @@
 %!TEX TS-program = xelatex
 %!TEX encoding = UTF-8 Unicode
-% Awesome CV LaTeX Template for CV/Resume
+% Awesome CV LaTeX 模板 - CV/简历
 %
-% This template has been downloaded from:
+% 此模板下载自：
 % https://github.com/posquit0/Awesome-CV
 %
-% Author:
+% 作者：
 % Claud D. Park <posquit0.bj@gmail.com>
 % http://www.posquit0.com
 %
-% Template license:
+% 模板许可证：
 % CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 %
 
 
 %-------------------------------------------------------------------------------
-% CONFIGURATIONS
+% 配置
 %-------------------------------------------------------------------------------
-% A4 paper size by default, use 'letterpaper' for US letter
+% 默认 A4 纸张，使用 'letterpaper' 切换到美国信纸
 \documentclass[11pt, a4paper]{awesome-cv}
 
-% Configure page margins with geometry
+% 使用 geometry 配置页面边距
 \geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
 
-% Color for highlights
-% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
+% 高亮颜色
+% Awesome 颜色：awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
 %                 awesome-nephritis, awesome-concrete, awesome-darknight
 \colorlet{awesome}{awesome-red}
-% Uncomment if you would like to specify your own color
+% 取消注释以指定你自己的颜色
 % \definecolor{awesome}{HTML}{3E6D9C}
 
-% Colors for text
-% Uncomment if you would like to specify your own color
+% 文本颜色
+% 取消注释以指定你自己的颜色
 % \definecolor{darktext}{HTML}{414141}
 % \definecolor{text}{HTML}{333333}
 % \definecolor{graytext}{HTML}{5D5D5D}
 % \definecolor{lighttext}{HTML}{999999}
 % \definecolor{sectiondivider}{HTML}{5D5D5D}
 
-% Set false if you don't want to highlight section with awesome color
+% 如果不希望用 awesome 颜色高亮章节标题，设为 false
 \setbool{acvSectionColorHighlight}{true}
 
-% If you would like to change the social information separator from a pipe (|) to something else
+% 如果你想将社交信息分隔符从竖线 (|) 改为其他符号
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
 
 %-------------------------------------------------------------------------------
-%	PERSONAL INFORMATION
-%	Comment any of the lines below if they are not required
+%	个人信息
+%	如果不需要，可以注释掉下面任何一行
 %-------------------------------------------------------------------------------
-% Available options: circle|rectangle,edge/noedge,left/right
+% 可用选项：circle|rectangle,edge/noedge,left/right
 % \photo[rectangle,edge,right]{./examples/profile}
 \name{Byungjin}{Park}
-\position{DevOps Engineer{\enskip\cdotp\enskip}Software Architect}
-\address{Mapo-gu, Seoul, Republic of Korea}
+\position{DevOps 工程师{\enskip\cdotp\enskip}软件架构师}
+\address{大韩民国首尔市麻浦区}
 
 \mobile{(+82) 10-9030-1843}
 %\whatsapp{(+82) 10-9030-1843}
 \email{posquit0.bj@gmail.com}
-%\dateofbirth{January 1st, 1970}
+%\dateofbirth{1970年1月1日}
 \homepage{www.posquit0.com}
 \github{posquit0}
 \linkedin{posquit0}
@@ -73,31 +73,31 @@
 % \hackerrank{hackerrank-id}
 % \telegram{telegram-username}
 % \googlescholar{googlescholar-id}{name-to-display}
-%% \firstname and \lastname will be used
+%% 将使用 \firstname 和 \lastname
 % \googlescholar{googlescholar-id}{}
-% \extrainfo{extra information}
+% \extrainfo{额外信息}
 
-\quote{``Be the change that you want to see in the world."}
+\quote{``欲变世界，先变其身。"}
 
 
 %-------------------------------------------------------------------------------
 \begin{document}
 
-% Print the header with above personal information
-% Give optional argument to change alignment(C: center, L: left, R: right)
+% 打印带有上述个人信息的页眉
+% 提供可选参数来更改对齐方式（C：居中，L：左对齐，R：右对齐）
 \makecvheader[C]
 
-% Print the footer with 3 arguments(<left>, <center>, <right>)
-% Leave any of these blank if they are not needed
+% 打印页脚，包含 3 个参数（<左>、<中>、<右>）
+% 如果不需要，可以将它们留空
 \makecvfooter
   {\today}
-  {Byungjin Park~~~·~~~Résumé}
+  {Byungjin Park~~~·~~~简历}
   {\thepage}
 
 
 %-------------------------------------------------------------------------------
-%	CV/RESUME CONTENT
-%	Each section is imported separately, open each file in turn to modify content
+%	CV/简历 内容
+%	每个章节单独导入，请依次打开每个文件修改内容
 %-------------------------------------------------------------------------------
 \input{resume/summary.tex}
 \input{resume/experience.tex}

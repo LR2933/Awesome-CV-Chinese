@@ -1,41 +1,39 @@
-%% Start of file `awesome-cv.cls'.
-% Awesome CV Class File
+%% 文件 `awesome-cv.cls' 开头。
+% Awesome CV 类文件
 %
-% This class has been downloaded from:
+% 此类文件下载自：
 % https://github.com/posquit0/Awesome-CV
 %
-% Author:
+% 作者：
 % Claud D. Park <posquit0.bj@gmail.com>
 % http://www.posquit0.com
 %
-% Notes:
-% 1) This class file defines the structure and layout of the template file (cv.tex, resume.tex).
-% 2) It has been written in such a way that under most circumstances you
-% should not need to edit it.
+% 说明：
+% 1) 此类文件定义了模板文件（cv.tex、resume.tex）的结构和布局。
+% 2) 它的编写方式使得在大多数情况下你不需要编辑它。
 %
-% Class license:
+% 类许可证：
 % LPPL v1.3c (http://www.latex-project.org/lppl)
 %
 
 
 %-------------------------------------------------------------------------------
-%                Identification
+%                标识
 %-------------------------------------------------------------------------------
 \ProvidesClass{awesome-cv}[2017/02/05 v1.6.1 Awesome Curriculum Vitae Class]
 \NeedsTeXFormat{LaTeX2e}
 
 
 %-------------------------------------------------------------------------------
-%                Class options
+%                类选项
 %
-% (need to be done before the external package loading, for example because
-% we need \paperwidth, \paperheight and \@ptsize to be defined before loading
-% geometry and fancyhdr)
+%（需要在外包加载之前完成，例如因为我们需要在加载 geometry
+% 和 fancyhdr 之前定义 \paperwidth、\paperheight 和 \@ptsize）
 %-------------------------------------------------------------------------------
-% Options for draft or final
+% 草稿或终稿选项
 \DeclareOption{draft}{\setlength\overfullrule{5pt}}
 \DeclareOption{final}{\setlength\overfullrule{0pt}}
-% Inherit options of article
+% 继承 article 的选项
 \DeclareOption*{%
   \PassOptionsToClass{\CurrentOption}{article}
 }
@@ -44,38 +42,38 @@
 
 
 %-------------------------------------------------------------------------------
-%                3rd party packages
+%                第三方包
 %-------------------------------------------------------------------------------
-% Needed to make fixed length table
+% 用于制作固定长度表格
 \RequirePackage{array}
 \RequirePackage{tabularx}
-% Needed to handle list environment
+% 用于处理列表环境
 \RequirePackage{enumitem}
-% Needed to handle text alignment
+% 用于处理文本对齐
 \RequirePackage{ragged2e}
-% Needed to configure page layout
+% 用于配置页面布局
 \RequirePackage{geometry}
-% Needed to make header & footer efficiently
+% 用于高效制作页眉和页脚
 \RequirePackage{fancyhdr}
-% Needed to manage colors
+% 用于管理颜色
 \RequirePackage{xcolor}
-% Needed to use \ifxetex-\else-\fi statement
+% 用于使用 \ifxetex-\else-\fi 语句
 \RequirePackage{ifxetex}
-% Needed to use \if-\then-\else statement
+% 用于使用 \if-\then-\else 语句
 \RequirePackage{xifthen}
-% Needed to strip chars from telephone number
+% 用于从电话号码中去除字符
 \RequirePackage{xstring}
-% Needed to use a toolbox of programming tools
+% 用于使用编程工具箱
 \RequirePackage{etoolbox}
-% Needed to change line spacing in specific environment
+% 用于在特定环境中更改行距
 \RequirePackage{setspace}
-% Needed to manage fonts
+% 用于管理字体
 \RequirePackage[quiet]{fontspec}
-% To support LaTeX quoting style
+% 支持 LaTeX 引用样式
 \defaultfontfeatures{Ligatures=TeX}
-% Needed to manage math fonts
+% 用于管理数学字体
 \RequirePackage{unicode-math}
-% Needed to use icons from font-awesome
+% 用于使用 font-awesome 图标
 \RequirePackage{fontawesome6}
 \RequirePackage{accsupp}
 \defaultfontfeatures{
@@ -105,11 +103,11 @@
   FontFace={l}{n}{Font=* Light},
   FontFace={l}{it}{Font=* Light Italic},
 ]
-% Needed for the photo ID
+% 用于照片 ID
 \RequirePackage[skins]{tcolorbox}
-% Needed to deal a paragraphs
+% 用于处理段落
 \RequirePackage{parskip}
-% Needed to deal hyperlink
+% 用于处理超链接
 \RequirePackage[hidelinks,unicode,pdfpagelabels=false]{hyperref}
 \hypersetup{%
   pdftitle={},
@@ -117,56 +115,56 @@
   pdfsubject={},
   pdfkeywords={}
 }
-% Solves issues Warning: File `cv.out' has changed
+% 解决 Warning: File `cv.out' has changed 警告
 \RequirePackage{bookmark}
 
 %-------------------------------------------------------------------------------
-%                Configuration for directory locations
+%                目录位置配置
 %-------------------------------------------------------------------------------
-% Configure an optional directory location for fonts(default: 'fonts/')
-% Not required anymore but left in place for backward compatability.
+% 配置可选的字体目录位置（默认：'fonts/'）
+% 不再需要，但保留以保持向后兼容。
 \newcommand*{\fontdir}[1][fonts/]{\def\@fontdir{#1}}
 
 %-------------------------------------------------------------------------------
-%                Configuration for layout
+%                布局配置
 %-------------------------------------------------------------------------------
-%% Page Layout
-% Configure page margins with geometry
+%% 页面布局
+% 使用 geometry 配置页面边距
 \geometry{left=2.0cm, top=1.5cm, right=2.0cm, bottom=2.0cm, footskip=.5cm}
 
-%% Header & Footer
-% Set offset to each header and footer
+%% 页眉和页脚
+% 设置每个页眉和页脚的偏移
 \fancyhfoffset{0em}
-% Remove head rule
+% 移除页眉线
 \renewcommand{\headrulewidth}{0pt}
-% Clear all header & footer fields
+% 清除所有页眉和页脚字段
 \fancyhf{}
-% Enable if you want to make header or footer using fancyhdr
+% 启用如果你想要使用 fancyhdr 制作页眉或页脚
 \pagestyle{fancy}
 
 
 %-------------------------------------------------------------------------------
-%                Configuration for colors
+%                颜色配置
 %-------------------------------------------------------------------------------
-% Gray-scale colors
+% 灰度颜色
 \definecolor{white}{HTML}{FFFFFF}
 \definecolor{black}{HTML}{000000}
 \definecolor{darkgray}{HTML}{333333}
 \definecolor{gray}{HTML}{5D5D5D}
 \definecolor{lightgray}{HTML}{999999}
-% Basic colors
+% 基本颜色
 \definecolor{green}{HTML}{C2E15F}
 \definecolor{orange}{HTML}{FDA333}
 \definecolor{purple}{HTML}{D3A4F9}
 \definecolor{red}{HTML}{FB4485}
 \definecolor{blue}{HTML}{6CE0F1}
-% Text colors
+% 文本颜色
 \definecolor{darktext}{HTML}{414141}
 \colorlet{text}{darkgray}
 \colorlet{graytext}{gray}
 \colorlet{lighttext}{lightgray}
 \colorlet{sectiondivider}{gray}
-% Awesome colors
+% Awesome 颜色
 \definecolor{awesome-emerald}{HTML}{00A388}
 \definecolor{awesome-skyblue}{HTML}{0395DE}
 \definecolor{awesome-red}{HTML}{DC3522}
@@ -177,12 +175,12 @@
 \definecolor{awesome-darknight}{HTML}{131A28}
 \colorlet{awesome}{awesome-red}
 
-% Boolean value to switch section color highlighting
+% 切换章节颜色高亮的布尔值
 \newbool{acvSectionColorHighlight}
 \setbool{acvSectionColorHighlight}{true}
 
 %-------------------------------------------------------------------------------
-%                Configuration for fonts
+%                字体配置
 %-------------------------------------------------------------------------------
 \newcommand*{\headerfont}{\roboto\selectfont}
 \newcommand*{\headerfontlight}{\roboto\fontseries{l}\selectfont}
@@ -191,10 +189,10 @@
 \newcommand*{\bodyfontlight}{\sffamily\fontseries{l}\selectfont}
 
 %-------------------------------------------------------------------------------
-%                Configuration for styles
+%                样式配置
 %-------------------------------------------------------------------------------
-% Configure styles for each CV elements
-% For fundamental structures
+% 配置每个 CV 元素的样式
+% 用于基本结构
 \newcommand*{\headerfirstnamestyle}[1]{{\fontsize{32pt}{1em}\headerfontlight\color{graytext} #1}}
 \newcommand*{\headerlastnamestyle}[1]{{\fontsize{32pt}{1em}\headerfont\bfseries\color{text} #1}}
 \newcommand*{\headerpositionstyle}[1]{{\fontsize{7.6pt}{1em}\bodyfont\scshape\color{awesome} #1}}
@@ -213,31 +211,31 @@
 \newcommand*{\subsectionstyle}[1]{{\fontsize{12pt}{1em}\bodyfont\scshape\textcolor{text}{#1}}}
 \newcommand*{\paragraphstyle}{\fontsize{9pt}{1em}\bodyfontlight\upshape\color{text}}
 
-% For elements of entry
+% 用于条目元素
 \newcommand*{\entrytitlestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
 \newcommand*{\entrypositionstyle}[1]{{\fontsize{8pt}{1em}\bodyfont\scshape\color{graytext} #1}}
 \newcommand*{\entrydatestyle}[1]{{\fontsize{8pt}{1em}\bodyfontlight\slshape\color{graytext} #1}}
 \newcommand*{\entrylocationstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\slshape\color{awesome} #1}}
 \newcommand*{\descriptionstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\upshape\color{text} #1}}
 
-% For elements of subentry
+% 用于子条目元素
 \newcommand*{\subentrytitlestyle}[1]{{\fontsize{8pt}{1em}\bodyfont\mdseries\color{graytext} #1}}
 \newcommand*{\subentrypositionstyle}[1]{{\fontsize{7pt}{1em}\bodyfont\scshape\color{graytext} #1}}
 \newcommand*{\subentrydatestyle}[1]{{\fontsize{7pt}{1em}\bodyfontlight\slshape\color{graytext} #1}}
 \newcommand*{\subentrylocationstyle}[1]{{\fontsize{7pt}{1em}\bodyfontlight\slshape\color{awesome} #1}}
 \newcommand*{\subdescriptionstyle}[1]{{\fontsize{8pt}{1em}\bodyfontlight\upshape\color{text} #1}}
 
-% For elements of honor
+% 用于荣誉元素
 \newcommand*{\honortitlestyle}[1]{{\fontsize{9pt}{1em}\bodyfont\color{graytext} #1}}
 \newcommand*{\honorpositionstyle}[1]{{\fontsize{9pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
 \newcommand*{\honordatestyle}[1]{{\fontsize{9pt}{1em}\bodyfont\color{graytext} #1}}
 \newcommand*{\honorlocationstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\slshape\color{awesome} #1}}
 
-% For elements of skill
+% 用于技能元素
 \newcommand*{\skilltypestyle}[1]{{\fontsize{10pt}{1em}\bodyfont\bfseries\color{darktext} #1}}
 \newcommand*{\skillsetstyle}[1]{{\fontsize{9pt}{1em}\bodyfontlight\color{text} #1}}
 
-% For elements of the cover letter
+% 用于求职信元素
 \newcommand*{\lettersectionstyleface}[1]{{\fontsize{14pt}{1em}\bodyfont\bfseries #1}}
 \newcommand*{\lettersectionstyle}[1]{%
   \def\@acvLetterSectionTmp{#1}
@@ -256,10 +254,10 @@
 
 
 %-------------------------------------------------------------------------------
-%                Commands for personal information
+%                个人信息命令
 %-------------------------------------------------------------------------------
-% Define photo ID
-% Usage: \photo[circle|rectangle,edge|noedge,left|right]{<path-to-image>}
+% 定义照片 ID
+% 用法：\photo[circle|rectangle,edge|noedge,left|right]{<图片路径>}
 \newcommand{\photo}[2][circle,edge,left]{%
   \def\@photo{#2}
   \@for\tmp:=#1\do{%
@@ -275,45 +273,45 @@
 \def\@photoedge{edge}
 \def\@photoalign{left}
 
-% Define writer's name
-% Usage: \name{<firstname>}{<lastname>}
-% Usage: \firstname{<firstname>}
-% Usage: \lastname{<lastname>}
-% Usage: \familyname{<familyname>}
+% 定义作者姓名
+% 用法：\name{<名>}{<姓>}
+% 用法：\firstname{<名>}
+% 用法：\lastname{<姓>}
+% 用法：\familyname{<家族姓>}
 \newcommand*{\name}[2]{\def\@firstname{#1}\def\@lastname{#2}}
 \newcommand*{\firstname}[1]{\def\@firstname{#1}}
 \newcommand*{\lastname}[1]{\def\@lastname{#1}}
 \newcommand*{\familyname}[1]{\def\@lastname{#1}}
 \def\@familyname{\@lastname}
 
-% Define writer's address
-% Usage: \address{<address>}
+% 定义作者地址
+% 用法：\address{<地址>}
 \newcommand*{\address}[1]{\def\@address{#1}}
 
-% Define writer's position
-% Usage: \position{<position>}
+% 定义作者职位
+% 用法：\position{<职位>}
 \newcommand*{\position}[1]{\def\@position{#1}}
 
-% Defines writer's mobile (optional)
-% Usage: \mobile{<mobile number>}
+% 定义作者手机号（可选）
+% 用法：\mobile{<手机号码>}
 \newcommand*{\mobile}[1]
 {
   \def\@mobile{#1}
   \def\@teluri{tel:\@mobile}
-  % Strip unwanted characters
+  % 去除不需要的字符
   \StrDel{\@teluri}{ }[\@teluri]%
   \StrDel{\@teluri}{-}[\@teluri]%
   \StrDel{\@teluri}{(}[\@teluri]%
   \StrDel{\@teluri}{)}[\@teluri]%
 }
 
-% Defines writer's WhatsApp (optional)
-% Usage: \whatsapp{<mobile number>}
+% 定义作者 WhatsApp（可选）
+% 用法：\whatsapp{<手机号码>}
 \newcommand*{\whatsapp}[1]
 {
   \def\@whatsapp{#1}
   \def\@wameuri{https://wa.me/\@whatsapp}
-  % Strip unwanted characters
+  % 去除不需要的字符
   \StrDel{\@wameuri}{ }[\@wameuri]%
   \StrDel{\@wameuri}{+}[\@wameuri]%
   \StrDel{\@wameuri}{-}[\@wameuri]%
@@ -321,93 +319,93 @@
   \StrDel{\@wameuri}{)}[\@wameuri]%
 }
 
-% Defines writer's email (optional)
-% Usage: \email{<email address>}
+% 定义作者邮箱（可选）
+% 用法：\email{<邮箱地址>}
 \newcommand*{\email}[1]{\def\@email{#1}}
 
-% Defines writer's date of birth (optional)
-% Usage: \dateofbirth{<date>}
+% 定义作者出生日期（可选）
+% 用法：\dateofbirth{<日期>}
 \newcommand*{\dateofbirth}[1]{\def\@dateofbirth{#1}}
 
-% Defines writer's homepage (optional)
-% Usage: \homepage{<url>}
+% 定义作者主页（可选）
+% 用法：\homepage{<网址>}
 \newcommand*{\homepage}[1]{\def\@homepage{#1}}
 
-% Defines writer's github (optional)
-% Usage: \github{<github-nick>}
+% 定义作者 GitHub（可选）
+% 用法：\github{<github-用户名>}
 \newcommand*{\github}[1]{\def\@github{#1}}
 
-% Defines writer's gitlab (optional)
-% Usage: \gitlab{<gitlab-nick>}
+% 定义作者 GitLab（可选）
+% 用法：\gitlab{<gitlab-用户名>}
 \newcommand*{\gitlab}[1]{\def\@gitlab{#1}}
 
-% Defines writer's bitbucket (optional)
-% Usage: \bitbucket{<bitbucket-nick>}
+% 定义作者 Bitbucket（可选）
+% 用法：\bitbucket{<bitbucket-用户名>}
 \newcommand*{\bitbucket}[1]{\def\@bitbucket{#1}}
 
-% Defines writer's stackoverflow profile (optional)
-% Usage: \stackoverflow{<so userid>}{<so username>}
-%   e.g.https://stackoverflow.com/users/123456/sam-smith
-%       would be \stackoverflow{123456}{sam-smith}
+% 定义作者 StackOverflow 资料（可选）
+% 用法：\stackoverflow{<so 用户ID>}{<so 用户名>}
+%   例如：https://stackoverflow.com/users/123456/sam-smith
+%       应写作 \stackoverflow{123456}{sam-smith}
 \newcommand*{\stackoverflow}[2]{\def\@stackoverflowid{#1}\def\@stackoverflowname{#2}}
 
-% Defines writer's linked-in (optional)
-% Usage: \linkedin{<linked-in-nick>}
+% 定义作者 LinkedIn（可选）
+% 用法：\linkedin{<linkedin-用户名>}
 \newcommand*{\linkedin}[1]{\def\@linkedin{#1}}
 
-% Defines writer's orcid (optional)
-% Usage: \orcid{<orcid-num>}
+% 定义作者 ORCID（可选）
+% 用法：\orcid{<orcid-号码>}
 \newcommand*{\orcid}[1]{\def\@orcid{#1}}
 
-% Defines writer's twitter (optional)
-% Usage: \twitter{<twitter handle>}
+% 定义作者 Twitter（可选）
+% 用法：\twitter{<twitter 账号>}
 \newcommand*{\twitter}[1]{\def\@twitter{#1}}
 
-% Defines writer's x (formerly twitter) (optional)
-% Usage: \x{<x account>}
+% 定义作者 X（原 Twitter）（可选）
+% 用法：\x{<x 账号>}
 \newcommand*{\x}[1]{\def\@x{#1}}
 
-% Defines writer's Mastodon (optional)
-% Usage: \mastodon{<instance>}{<mastodon-nick>}
+% 定义作者 Mastodon（可选）
+% 用法：\mastodon{<实例>}{<mastodon-用户名>}
 \newcommand*{\mastodon}[2]{\def\@mastodoninstance{#1}\def\@mastodonname{#2}}
 
-% Defines writer's resarchgate (optional)
-% Usage: \researchgate{<researchgate-account>}
+% 定义作者 ResearchGate（可选）
+% 用法：\researchgate{<researchgate-账号>}
 \newcommand*{\researchgate}[1]{\def\@researchgate{#1}}
 
-% Defines writer's skype (optional)
-% Usage: \skype{<skype account>}
+% 定义作者 Skype（可选）
+% 用法：\skype{<skype 账号>}
 \newcommand*{\skype}[1]{\def\@skype{#1}}
 
-% Defines writer's reddit (optional)
-% Usage: \reddit{<reddit account>}
+% 定义作者 Reddit（可选）
+% 用法：\reddit{<reddit 账号>}
 \newcommand*{\reddit}[1]{\def\@reddit{#1}}
 
-% Defines writer's xing (optional)
-% Usage: \xing{<xing name>}
+% 定义作者 Xing（可选）
+% 用法：\xing{<xing 名称>}
 \newcommand*{\xing}[1]{\def\@xing{#1}}
 
-% Defines writer's medium profile (optional)
-% Usage: \medium{<medium account>}
+% 定义作者 Medium 资料（可选）
+% 用法：\medium{<medium 账号>}
 \newcommand*{\medium}[1]{\def\@medium{#1}}
 
-% Defines writer's kaggle (optional)
-% Usage: \kaggle{<kaggle handle>}
+% 定义作者 Kaggle（可选）
+% 用法：\kaggle{<kaggle 账号>}
 \newcommand*{\kaggle}[1]{\def\@kaggle{#1}}
 
-% Defines writer's Hackerrank (optional)
-% Usage: \hackerrank{<Hackerrank profile name>}
+% 定义作者 Hackerrank（可选）
+% 用法：\hackerrank{<Hackerrank 资料名称>}
 \newcommand*{\hackerrank}[1]{\def\@hackerrank{#1}}
 
-% Defines writer's Telegram (optional)
-% Usage: \telegram{<Telegram username>}
+% 定义作者 Telegram（可选）
+% 用法：\telegram{<Telegram 用户名>}
 \newcommand*{\telegram}[1]{\def\@telegram{#1}}
 
-% Defines writer's google scholar profile (optional)
-% Usage: \googlescholar{<googlescholar userid>}{<googlescholar username>}
-% e.g.https://scholar.google.co.uk/citations?user=wpZDx1cAAAAJ
-% would be \googlescholar{wpZDx1cAAAAJ}{Name-to-display-next-icon}
-% If 'googlescholar-name' is not provided than it defaults to
+% 定义作者 Google Scholar 资料（可选）
+% 用法：\googlescholar{<googlescholar 用户ID>}{<googlescholar 用户名>}
+% 例如：https://scholar.google.co.uk/citations?user=wpZDx1cAAAAJ
+% 应写作 \googlescholar{wpZDx1cAAAAJ}{图标旁显示的名称}
+% 如果未提供 'googlescholar-name'，则默认使用
 % '\firstname \lastname'
 \newcommand*{\googlescholar}[2]{%
   \def\@googlescholarid{#1}%
@@ -418,53 +416,53 @@
   }%
 }
 
-% Defines writer's extra information (optional)
-% Usage: \extrainfo{<extra information>}
+% 定义作者额外信息（可选）
+% 用法：\extrainfo{<额外信息>}
 \newcommand*{\extrainfo}[1]{\def\@extrainfo{#1}}
 
-% Defines writer's quote (optional)
-% Usage: \quote{<quote>}
+% 定义作者格言（可选）
+% 用法：\quote{<格言>}
 \renewcommand*{\quote}[1]{\def\@quote{#1}}
 
-% Defines recipient's information (cover letter only)
-% Usage: \recipient{<recipient name>}{<recipient address>}
-% Usage: \recipientname{<recipient name>}
-% Usage: \recipientaddress{<recipient address>}
+% 定义收件人信息（仅求职信）
+% 用法：\recipient{<收件人名称>}{<收件人地址>}
+% 用法：\recipientname{<收件人名称>}
+% 用法：\recipientaddress{<收件人地址>}
 \newcommand*{\recipient}[2]{\def\@recipientname{#1}\def\@recipientaddress{#2}}
 \newcommand*{\recipientname}[1]{\def\@recipientname{#1}}
 \newcommand*{\recipientaddress}[1]{\def\@recipientaddress{#1}}
 
-% Defines the title for letter (cover letter only, optional)
-% Usage: \lettertitle{<title>}
+% 定义求职信标题（仅求职信，可选）
+% 用法：\lettertitle{<标题>}
 \newcommand*{\lettertitle}[1]{\def\@lettertitle{#1}}
 
-% Defines the date for letter (cover letter only)
-% Usage: \letterdate{<date>}
+% 定义求职信日期（仅求职信）
+% 用法：\letterdate{<日期>}
 \newcommand*{\letterdate}[1]{\def\@letterdate{#1}}
 
-% Defines a message of opening for letter (cover letter only)
-% Usage: \letteropening{<message>}
+% 定义求职信开头语（仅求职信）
+% 用法：\letteropening{<消息>}
 \newcommand*{\letteropening}[1]{\def\@letteropening{#1}}
 
-% Defines a message of closing for letter (cover letter only)
-% Usage: \letterclosing{<message>}
+% 定义求职信结尾语（仅求职信）
+% 用法：\letterclosing{<消息>}
 \newcommand*{\letterclosing}[1]{\def\@letterclosing{#1}}
 
-% Defines an enclosure for letter (cover letter only, optional)
-% Usage: \letterenclosure[<enclosure name>]{<enclosure>}
-\newcommand*{\letterenclname}[1][Enclosure]{\def\@letterenclname{#1}}
+% 定义求职信附件（仅求职信，可选）
+% 用法：\letterenclosure[<附件名称>]{<附件>}
+\newcommand*{\letterenclname}[1][附件]{\def\@letterenclname{#1}}
 \newcommand*{\letterenclosure}[2][]{%
-  % if an optional argument is provided, use it to redefine \enclname
+  % 如果提供了可选参数，则用它重新定义 \enclname
   \ifthenelse{\equal{#1}{}}{}{\def\@letterenclname{#1}}
   \def\@letterenclosure{#2}
 }
 
 
 %-------------------------------------------------------------------------------
-%                Commands for extra
+%                额外命令
 %-------------------------------------------------------------------------------
-%% Define helper macros a user can change easily
-% Header
+%% 定义用户可以轻松更改的辅助宏
+% 页眉
 \newcommand{\acvHeaderNameDelim}{\space}
 \newcommand{\acvHeaderAfterNameSkip}{.4mm}
 \newcommand{\acvHeaderAfterPositionSkip}{.4mm}
@@ -474,24 +472,24 @@
 \newcommand{\acvHeaderAfterSocialSkip}{6mm}
 \newcommand{\acvHeaderAfterQuoteSkip}{5mm}
 
-% Others
+% 其他
 \newcommand{\acvSectionTopSkip}{3mm}
 \newcommand{\acvSectionContentTopSkip}{2.5mm}
 
 
 %-------------------------------------------------------------------------------
-%                Commands for utilities
+%                工具命令
 %-------------------------------------------------------------------------------
-% Use to align an element of tabular table
+% 用于对齐 tabular 表格中的元素
 \renewcommand{\tabularxcolumn}{p}
 \newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
 \newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
 \newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
 
-% Use to draw horizontal line with specific thickness
+% 用于绘制特定粗细的水平线
 \def\vhrulefill#1{\leavevmode\leaders\hrule\@height#1\hfill \kern\z@}
 
-% Use to execute conditional statements by checking empty string
+% 用于通过检查空字符串来执行条件语句
 \newcommand*{\ifempty}[3]{\ifthenelse{\isempty{#1}}{#2}{#3}}
 
 \newcommand{\faAlt}[3]{%
@@ -501,10 +499,10 @@
 }
 
 %-------------------------------------------------------------------------------
-%                Commands for elements of CV structure
+%                CV 结构元素命令
 %-------------------------------------------------------------------------------
-% Define a header for CV
-% Usage: \makecvheader
+% 定义 CV 的页眉
+% 用法：\makecvheader
 \newcommand*{\makecvheader}[1][C]{%
   \newcommand*{\drawphoto}{%
     \ifthenelse{\isundefined{\@photo}}{}{%
@@ -695,8 +693,8 @@
   \end{minipage}
 }
 
-% Define a footer for CV
-% Usage: \makecvfooter{<left>}{<center>}{<right>}
+% 定义 CV 的页脚
+% 用法：\makecvfooter{<左>}{<中>}{<右>}
 \newcommand*{\makecvfooter}[3]{%
   \fancyfoot{}
   \fancyfoot[L]{\footerstyle{#1}}
@@ -704,8 +702,8 @@
   \fancyfoot[R]{\footerstyle{#3}}
 }
 
-% Define a section for CV
-% Usage: \cvsection{<section-title>}
+% 定义 CV 的章节
+% 用法：\cvsection{<章节标题>}
 \newcommand{\cvsection}[1]{%
   \vspace{\acvSectionTopSkip}
   \sectionstyle{#1}
@@ -713,8 +711,8 @@
   \color{sectiondivider}\vhrulefill{0.9pt}
 }
 
-% Define a subsection for CV
-% Usage: \cvsubsection{<subsection-title>}
+% 定义 CV 的子章节
+% 用法：\cvsubsection{<子章节标题>}
 \newcommand{\cvsubsection}[1]{%
   \vspace{\acvSectionContentTopSkip}
   \vspace{-3mm}
@@ -722,7 +720,7 @@
   \phantomsection
 }
 
-% Define a paragraph for CV
+% 定义 CV 的段落
 \newenvironment{cvparagraph}{%
   \vspace{\acvSectionContentTopSkip}
   \vspace{-3mm}
@@ -732,15 +730,15 @@
   \vspace{2mm}
 }
 
-% Define an environment for cventry
+% 定义 cventry 环境
 \newenvironment{cventries}{%
   \vspace{\acvSectionContentTopSkip}
   \begin{center}
 }{%
   \end{center}
 }
-% Define an entry of cv information
-% Usage: \cventry{<position>}{<title>}{<location>}{<date>}{<description>}
+% 定义一条 CV 信息条目
+% 用法：\cventry{<职位>}{<标题>}{<地点>}{<日期>}{<描述>}
 \newcommand*{\cventry}[5]{%
   \vspace{-2.0mm}
   \setlength\tabcolsep{0pt}
@@ -756,14 +754,14 @@
   \end{tabular*}%
 }
 
-% Define an environment for cvsubentry
+% 定义 cvsubentry 环境
 \newenvironment{cvsubentries}{%
   \begin{center}
 }{%
   \end{center}
 }
-% Define a subentry of cv information
-% Usage: \cvsubentry{<position>}{<title>}{<date>}{<description>}
+% 定义一条 CV 子信息条目
+% 用法：\cvsubentry{<职位>}{<标题>}{<日期>}{<描述>}
 \newcommand*{\cvsubentry}[4]{%
   \setlength\tabcolsep{0pt}
   \setlength{\extrarowheight}{0pt}
@@ -780,7 +778,7 @@
   \end{tabular*}
 }
 
-% Define an environment for cvhonor
+% 定义 cvhonor 环境
 \newenvironment{cvhonors}{%
   \vspace{\acvSectionContentTopSkip}
   \vspace{-2mm}
@@ -792,13 +790,13 @@
     \end{tabular*}
   \end{center}
 }
-% Define a line of cv information(honor, award or something else)
-% Usage: \cvhonor{<position>}{<title>}{<location>}{<date>}
+% 定义一条 CV 信息行（荣誉、奖项或其他）
+% 用法：\cvhonor{<职位>}{<标题>}{<地点>}{<日期>}
 \newcommand*{\cvhonor}[4]{%
   \honordatestyle{#4} & \honorpositionstyle{#1}\ifempty{#2}{}{,} \honortitlestyle{#2} & \honorlocationstyle{#3} \\
 }
 
-% Define an environment for cvskill
+% 定义 cvskill 环境
 \newenvironment{cvskills}{%
   \vspace{\acvSectionContentTopSkip}
   \vspace{-2.0mm}
@@ -809,13 +807,13 @@
 \endtabularx\par
 }
 
-% Define a line of cv information(skill)
-% Usage: \cvskill{<type>}{<skillset>}
+% 定义一条 CV 信息行（技能）
+% 用法：\cvskill{<类型>}{<技能集>}
 \newcommand*{\cvskill}[2]{%
   \skilltypestyle{#1} & \leavevmode\skillsetstyle{#2} \\
 }
 
-% Define an environment for cvitems(for cventry)
+% 定义 cvitems 环境（用于 cventry）
 \newenvironment{cvitems}{%
   \vspace{-4.0mm}
   \begin{justify}
@@ -830,16 +828,16 @@
 
 
 %-------------------------------------------------------------------------------
-%                Commands for elements of Cover Letter
+%                求职信元素命令
 %-------------------------------------------------------------------------------
-% Define an environment for cvletter
+% 定义 cvletter 环境
 \newenvironment{cvletter}{%
   \lettertextstyle
 }{%
 }
 
-% Define a section for the cover letter
-% Usage: \lettersection{<section-title>}
+% 定义求职信的章节
+% 用法：\lettersection{<章节标题>}
 \newcommand{\lettersection}[1]{%
   \par\addvspace{2.5ex}
   \phantomsection{}
@@ -849,8 +847,8 @@
   \lettertextstyle
 }
 
-% Define a title of the cover letter
-% Usage: \makelettertitle
+% 定义求职信标题
+% 用法：\makelettertitle
 \newcommand*{\makelettertitle}{%
   \vspace{8.4mm}
   \setlength\tabcolsep{0pt}
@@ -867,8 +865,8 @@
   \lettertextstyle{\@letteropening}
 }
 
-% Define a closing of the cover letter
-% Usage: \makeletterclosing
+% 定义求职信结尾
+% 用法：\makeletterclosing
 \newcommand*{\makeletterclosing}{%
   \vspace{3.4mm}
   \lettertextstyle{\@letterclosing} \\\\

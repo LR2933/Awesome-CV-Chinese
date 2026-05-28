@@ -1,180 +1,180 @@
 %-------------------------------------------------------------------------------
-%	SECTION TITLE
+%	章节标题
 %-------------------------------------------------------------------------------
-\cvsection{Experience}
+\cvsection{工作经历}
 
 
 %-------------------------------------------------------------------------------
-%	CONTENT
+%	内容
 %-------------------------------------------------------------------------------
 \begin{cventries}
 
 %---------------------------------------------------------
   \cventry
-    {Founding Member \& Site Reliability Engineer \& Infrastructure Team Lead} % Job title
-    {Danggeun Pay Inc. (KarrotPay)} % Organization
-    {Seoul, S.Korea} % Location
-    {Mar. 2021 - Present} % Date(s)
+    {创始成员 \& 站点可靠性工程师 \& 基础设施团队负责人} % 职位
+    {Danggeun Pay Inc. (KarrotPay)} % 公司
+    {韩国首尔} % 地点
+    {2021年3月 - 至今} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Everything that matters.}
-        \item {Designed and provisioned the entire infrastructure on the AWS cloud to meet security compliance and acquire a business license for financial services in Korea.}
-        \item {Continuously improved the infrastructure architecture since launching the service. (currently 3.6 million users)}
-        \item {Established a standardized base for declarative management of infrastructures and service deployments, enabling operational efficiency and consistency. Over 90\% of AWS resources were all managed through standardized terraform modules. All add-ons and service workloads on the Kubernetes cluster were managed on a GitOps basis with Kustomize and ArgoCD.}
-        \item {Saved over 30\% of the overall AWS costs by establishing a quarterly purchasing strategiy for RI (Reserved Instance) and SP (Savings Plan) and by introducing Graviton instances.}
-        \item {Established a core architecture for regulating of outbound DNS traffic in multi-account and multi-VPC environments utilizing AWS Route53 DNS Firewall and FMS. This significantly increased the level of security confidence in the financial sector's segregated environment.}
-        \item {Introduced Okta employee identity solution in the company, establishing security policies and configuring SSO integration with over 20 enterprise systems including AWS, GitHub, Slack, Google Workspace. Set up a Hub and Spoke architecture, enabling a collaborative account structure with the parent company, Daangn Market.}
+      \begin{cvitems} % 工作职责描述
+        \item {负责所有重要事务。}
+        \item {在 AWS 云上设计并部署了整个基础设施，以满足韩国金融服务的安全合规要求并获得营业执照。}
+        \item {自服务上线以来持续改进基础设施架构。（目前拥有 360 万用户）}
+        \item {建立了基础设施和服务部署声明式管理的标准化基础，实现了运维效率和一致性。超过 90\% 的 AWS 资源都通过标准化的 Terraform 模块进行管理。Kubernetes 集群上的所有插件和服务工作负载均基于 GitOps 使用 Kustomize 和 ArgoCD 管理。}
+        \item {通过制定季度 RI（预留实例）和 SP（储蓄计划）采购策略以及引入 Graviton 实例，节省了超过 30\% 的整体 AWS 成本。}
+        \item {利用 AWS Route53 DNS Firewall 和 FMS，为多账户和多 VPC 环境建立了出站 DNS 流量管控的核心架构，显著提升了金融行业隔离环境的安全可信度。}
+        \item {在公司内部引入 Okta 员工身份解决方案，建立安全策略并配置了与 20 多个企业系统（包括 AWS、GitHub、Slack、Google Workspace）的 SSO 集成。搭建了 Hub and Spoke 架构，实现了与母公司 Danggeun Market 的协作账户结构。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Site Reliability Engineer} % Job title
-    {Danggeun Market Inc.} % Organization
-    {Seoul, S.Korea} % Location
-    {Feb. 2021 - Mar. 2021} % Date(s)
+    {站点可靠性工程师} % 职位
+    {Danggeun Market Inc.} % 公司
+    {韩国首尔} % 地点
+    {2021年2月 - 2021年3月} % 日期
     {
     }
 
 %---------------------------------------------------------
   \cventry
-    {Founding Member \& Director of Infrastructure Division} % Job title
-    {Kasa} % Organization
-    {Seoul, S.Korea} % Location
-    {Jun. 2018 - Jan. 2021} % Date(s)
+    {创始成员 \& 基础设施部门总监} % 职位
+    {Kasa} % 公司
+    {韩国首尔} % 地点
+    {2018年6月 - 2021年1月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Designed on-boarding process to guide new engineers, help them to focus on the right tasks, and set expectations to help them be successful at Infrastructure team.}
-        \item {Migrated the orchestration system from DC/OS to Kubernetes which is based on AWS EKS. Managed 3 Kubernetes clusters and 300+ pods. Managed all Kubernetes manifests declaratively with Kustomize and ArgoCD.}
-        \item {Designed and managed complex network configurations on AWS with 4 VPC and 100+ subnets. Separated the development network and operation network according to financial regulations. Established dedicated network connections from AWS VPC to partners' on-premise network based on AWS Direct Connect with secure connection using IPsec VPN. Provisioned OpenVPN servers with LDAP integration.}
-        \item {Provisioned a observability system with Kafka, Elastic Stack(Filebeat, Heartbeat, APM Server, Logstash, Elasticsearch, Kibana). Collected log, uptime, tracing data from hosts, containers, pods and more. The ES cluster which has 9 nodes processed more than 1 billion documents per month. Wrote Terraform module to easily provision ES cluster on AWS EC2 instances.}
-        \item {Provisioned a monitoring system with Kafka, Telegraf, InfluxDB, Grafana. Collected metrics from hosts, containers, pods and more. Wrote Terraform module to easily provision InfluxDB with HA on AWS EC2 instances.}
-        \item {Introduced Kong API Gateway to easily connect all API microservices with a declarative management method based on Terraform and Atlantis to collaborate and audit change history.}
-        \item {Provisioned the Directory Service for employee identity management based on OpenLDAP which guarantees HA with multi-master replication.}
-        \item {Implemented Worker microservices consuming Kafka event topics for email, SMS, Kakaotalk and Slack notification. Developed in-house framework to easily build Kafka consumer microservice with common features including retry on failure, DLQ(Dead Letter Queue), event routing and more.}
-        \item {Introduced Elastic APM to help distributed tracing, trouble-shooting and performance testing in MSA.}
+      \begin{cvitems} % 工作职责描述
+        \item {设计了新工程师入职流程，帮助引导新工程师专注于正确的任务，并设定期望以帮助他们在基础设施团队取得成功。}
+        \item {将编排系统从 DC/OS 迁移到基于 AWS EKS 的 Kubernetes。管理了 3 个 Kubernetes 集群和 300+ 个 Pod。使用 Kustomize 和 ArgoCD 声明式管理所有 Kubernetes 清单。}
+        \item {在 AWS 上设计和管理了复杂的网络配置，涉及 4 个 VPC 和 100+ 个子网。根据金融法规将开发网络和运维网络分离。基于 AWS Direct Connect 建立了从 AWS VPC 到合作伙伴本地网络的专用网络连接，并使用 IPsec VPN 进行安全连接。部署了集成 LDAP 的 OpenVPN 服务器。}
+        \item {使用 Kafka、Elastic Stack（Filebeat、Heartbeat、APM Server、Logstash、Elasticsearch、Kibana）部署了可观测性系统。从主机、容器、Pod 等处收集日志、运行时间和追踪数据。9 节点 ES 集群每月处理超过 10 亿条文档。编写了 Terraform 模块以便在 AWS EC2 实例上轻松部署 ES 集群。}
+        \item {使用 Kafka、Telegraf、InfluxDB、Grafana 部署了监控系统。从主机、容器、Pod 等处收集指标数据。编写了 Terraform 模块以便在 AWS EC2 实例上轻松部署高可用 InfluxDB。}
+        \item {引入 Kong API 网关，基于 Terraform 和 Atlantis 的声明式管理方法轻松连接所有 API 微服务，实现协作和变更历史审计。}
+        \item {基于 OpenLDAP 部署了员工身份管理目录服务，通过多主复制保证高可用性。}
+        \item {实现了消费 Kafka 事件主题的 Worker 微服务，用于邮件、短信、Kakaotalk 和 Slack 通知。开发了内部框架以便轻松构建 Kafka 消费者微服务，具备失败重试、DLQ（死信队列）、事件路由等通用功能。}
+        \item {引入 Elastic APM 以帮助微服务架构中的分布式追踪、故障排查和性能测试。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Software Architect} % Job title
-    {Omnious. Co., Ltd.} % Organization
-    {Seoul, S.Korea} % Location
-    {Jun. 2017 - May 2018} % Date(s)
+    {软件架构师} % 职位
+    {Omnious. Co., Ltd.} % 公司
+    {韩国首尔} % 地点
+    {2017年6月 - 2018年5月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Provisioned an easily managable hybrid infrastructure(Amazon AWS + On-premise) utilizing IaC(Infrastructure as Code) tools like Ansible, Packer and Terraform.}
-        \item {Built fully automated CI/CD pipelines on CircleCI for containerized applications using Docker, AWS ECR and Rancher.}
-        \item {Designed an overall service architecture and pipelines of the Machine Learning based Fashion Tagging API SaaS product with the micro-services architecture.}
-        \item {Implemented several API microservices in Node.js Koa and in the serverless AWS Lambda functions.}
-        \item {Deployed a centralized logging environment(ELK, Filebeat, CloudWatch, S3) which gather log data from docker containers and AWS resources.}
-        \item {Deployed a centralized monitoring environment(Grafana, InfluxDB, CollectD) which gather system metrics as well as docker run-time metrics.}
+      \begin{cvitems} % 工作职责描述
+        \item {利用 Ansible、Packer 和 Terraform 等 IaC（基础设施即代码）工具部署了易于管理的混合基础设施（Amazon AWS + 本地）。}
+        \item {使用 Docker、AWS ECR 和 Rancher，在 CircleCI 上为容器化应用构建了全自动 CI/CD 流水线。}
+        \item {基于微服务架构，设计了基于机器学习的时尚标签 API SaaS 产品的整体服务架构和流水线。}
+        \item {使用 Node.js Koa 和无服务器 AWS Lambda 函数实现了多个 API 微服务。}
+        \item {部署了集中式日志环境（ELK、Filebeat、CloudWatch、S3），从 Docker 容器和 AWS 资源收集日志数据。}
+        \item {部署了集中式监控环境（Grafana、InfluxDB、CollectD），收集系统指标以及 Docker 运行时指标。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Co-founder \& Software Engineer} % Job title
-    {PLAT Corp.} % Organization
-    {Seoul, S.Korea} % Location
-    {Jan. 2016 - Jun. 2017} % Date(s)
+    {联合创始人 \& 软件工程师} % 职位
+    {PLAT Corp.} % 公司
+    {韩国首尔} % 地点
+    {2016年1月 - 2017年6月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Implemented RESTful API server for car rental booking application(CARPLAT in Google Play).}
-        \item {Built and deployed overall service infrastructure utilizing Docker container, CircleCI, and several AWS stack(Including EC2, ECS, Route 53, S3, CloudFront, RDS, ElastiCache, IAM), focusing on high-availability, fault tolerance, and auto-scaling.}
-        \item {Developed an easy-to-use Payment module which connects to major PG(Payment Gateway) companies in Korea.}
+      \begin{cvitems} % 工作职责描述
+        \item {为汽车租赁预订应用（Google Play 上的 CARPLAT）实现了 RESTful API 服务器。}
+        \item {利用 Docker 容器、CircleCI 以及多种 AWS 服务（包括 EC2、ECS、Route 53、S3、CloudFront、RDS、ElastiCache、IAM），构建并部署了整体服务基础设施，重点关注高可用性、容错和自动扩展。}
+        \item {开发了易于使用的支付模块，连接韩国主要的 PG（支付网关）公司。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Researcher} % Job title
-    {Undergraduate Research, Machine Learning Lab(Prof. Seungjin Choi)} % Organization
-    {Pohang, S.Korea} % Location
-    {Mar. 2016 - Exp. Jun. 2017} % Date(s)
+    {研究员} % 职位
+    {本科研究，机器学习实验室（崔胜真教授）} % 组织
+    {韩国浦项} % 地点
+    {2016年3月 - 预计2017年6月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Researched classification algorithms(SVM, CNN) to improve accuracy of human exercise recognition with wearable device.}
-        \item {Developed two TIZEN applications to collect sample data set and to recognize user exercise on SAMSUNG Gear S.}
+      \begin{cvitems} % 工作职责描述
+        \item {研究分类算法（SVM、CNN），以提高可穿戴设备人体运动识别的准确率。}
+        \item {开发了两个 TIZEN 应用程序，用于在 SAMSUNG Gear S 上收集样本数据集和识别用户运动。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Software Engineer \& Security Researcher (Compulsory Military Service)} % Job title
-    {R.O.K Cyber Command, MND} % Organization
-    {Seoul, S.Korea} % Location
-    {Aug. 2014 - Apr. 2016} % Date(s)
+    {软件工程师 \& 安全研究员（义务兵役）} % 职位
+    {国防部 大韩民国网络司令部} % 组织
+    {韩国首尔} % 地点
+    {2014年8月 - 2016年4月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Lead engineer on agent-less backtracking system that can discover client device's fingerprint(including public and private IP) independently of the Proxy, VPN and NAT.}
-        \item {Implemented a distributed web stress test tool with high anonymity.}
-        \item {Implemented a military cooperation system which is web based real time messenger in Scala on Lift.}
+      \begin{cvitems} % 工作职责描述
+        \item {主导开发了无代理回溯系统，可在独立于代理、VPN 和 NAT 的情况下发现客户端设备的指纹（包括公网和私网 IP）。}
+        \item {实现了一个具有高匿名性的分布式 Web 压力测试工具。}
+        \item {使用 Scala on Lift 实现了一个基于 Web 的实时通讯军事协作系统。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Game Developer Intern at Global Internship Program} % Job title
-    {NEXON} % Organization
-    {Seoul, S.Korea \& LA, U.S.A} % Location
-    {Jan. 2013 - Feb. 2013} % Date(s)
+    {游戏开发实习生（全球实习计划）} % 职位
+    {NEXON} % 公司
+    {韩国首尔 \& 美国洛杉矶} % 地点
+    {2013年1月 - 2013年2月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Developed in Cocos2d-x an action puzzle game(Dragon Buster) targeting U.S. market.}
-        \item {Implemented API server which is communicating with game client and In-App Store, along with two other team members who wrote the game logic and designed game graphics.}
-        \item {Won the 2nd prize in final evaluation.}
+      \begin{cvitems} % 工作职责描述
+        \item {使用 Cocos2d-x 开发了面向美国市场的动作益智游戏（Dragon Buster）。}
+        \item {实现了与游戏客户端和应用内商店通信的 API 服务器，与另外两名负责游戏逻辑和游戏美术的团队成员协作完成。}
+        \item {在最终评审中获得二等奖。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Researcher for <Detecting video’s torrents using image similarity algorithms>} % Job title
-    {Undergraduate Research, Computer Vision Lab(Prof. Bohyung Han)} % Organization
-    {Pohang, S.Korea} % Location
-    {Sep. 2012 - Feb. 2013} % Date(s)
+    {研究员，项目《使用图像相似度算法检测视频种子》} % 职位
+    {本科研究，计算机视觉实验室（韩宝亨教授）} % 组织
+    {韩国浦项} % 地点
+    {2012年9月 - 2013年2月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Researched means of retrieving a corresponding video based on image contents using image similarity algorithm.}
-        \item {Implemented prototype that users can obtain torrent magnet links of corresponding video relevant to an image on web site.}
+      \begin{cvitems} % 工作职责描述
+        \item {研究了基于图像内容使用图像相似度算法检索对应视频的方法。}
+        \item {实现了原型系统，用户可以在网站上获取与图像相关的对应视频的种子磁力链接。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Software Engineer Trainee} % Job title
-    {Software Maestro (funded by Korea Ministry of Knowledge and Economy)} % Organization
-    {Seoul, S.Korea} % Location
-    {Jul. 2012 - Jun. 2013} % Date(s)
+    {软件工程师实习生} % 职位
+    {Software Maestro（韩国知识经济部资助）} % 组织
+    {韩国首尔} % 地点
+    {2012年7月 - 2013年6月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Performed research memory management strategies of OS and implemented in Python an interactive simulator for Linux kernel memory management.}
+      \begin{cvitems} % 工作职责描述
+        \item {研究了操作系统内存管理策略，并使用 Python 实现了 Linux 内核内存管理的交互式模拟器。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Software Engineer} % Job title
-    {ShitOne Corp.} % Organization
-    {Seoul, S.Korea} % Location
-    {Dec. 2011 - Feb. 2012} % Date(s)
+    {软件工程师} % 职位
+    {ShitOne Corp.} % 公司
+    {韩国首尔} % 地点
+    {2011年12月 - 2012年2月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Developed a proxy drive smartphone application which connects proxy driver and customer. Implemented overall Android application logic and wrote API server for community service, along with lead engineer who designed bidding protocol on raw socket and implemented API server for bidding.}
+      \begin{cvitems} % 工作职责描述
+        \item {开发了连接代驾司机和顾客的代驾智能手机应用。实现了整体 Android 应用逻辑并为社区服务编写了 API 服务器，与负责设计原始 Socket 竞标协议并实现竞标 API 服务器的主力工程师协作完成。}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
   \cventry
-    {Freelance Penetration Tester} % Job title
-    {SAMSUNG Electronics} % Organization
-    {S.Korea} % Location
-    {Sep. 2013, Mar. 2011 - Oct. 2011} % Date(s)
+    {自由职业渗透测试员} % 职位
+    {SAMSUNG 电子} % 公司
+    {韩国} % 地点
+    {2013年9月, 2011年3月 - 2011年10月} % 日期
     {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Conducted penetration testing on SAMSUNG KNOX, which is solution for enterprise mobile security.}
-        \item {Conducted penetration testing on SAMSUNG Smart TV.}
+      \begin{cvitems} % 工作职责描述
+        \item {对 SAMSUNG KNOX（企业移动安全解决方案）进行渗透测试。}
+        \item {对 SAMSUNG Smart TV 进行渗透测试。}
       \end{cvitems}
       %\begin{cvsubentries}
       %  \cvsubentry{}{KNOX(Solution for Enterprise Mobile Security) Penetration Testing}{Sep. 2013}{}
